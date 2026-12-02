@@ -1,0 +1,14 @@
+{
+  "name": "bill-calendar",
+  "version": "1.0.0",
+  "description": "See every bill and payday on a calendar, plus the exact day your balance dips lowest.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/bill-calendar/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}

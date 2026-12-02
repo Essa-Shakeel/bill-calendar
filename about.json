@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Places monthly, every-two-weeks and yearly bills and paycheques on a month calendar",
+    "Puts a day 31 bill on the last day of shorter months",
+    "Running end-of-day balance for every day of the month",
+    "Flags the lowest-balance day and any day that goes below zero",
+    "Line chart of the balance across the month"
+  ],
+  "how": "Each item fires on the days its rule allows: monthly on day `D` (clamped to the month end), every 14 days from a start date, or yearly on a month and day. Each day's balance is `previous + income - bills`, starting from the opening chequing balance.",
+  "topics": ["bill-calendar", "cash-flow", "budgeting", "personal-finance"]
+}
